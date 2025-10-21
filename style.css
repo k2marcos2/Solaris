@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #000000;
+  padding: 30px;
+  color: #333;
+}
+
+h1 {
+  color: #fffefe;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.file-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.file {
+  width: 80%;
+  max-width: 500px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 15px;
+  margin: 10px 0;
+  transition: transform 0.2s ease;
+}
+
+.file:hover {
+  transform: scale(1.02);
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
